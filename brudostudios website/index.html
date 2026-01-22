@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRUDO Studios™</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="vhs">
+
+<header class="navbar">
+  <a href="index.html" class="logo-link" aria-label="BRUDO Studios home">
+    <img src="assets/brudo-logo.png" alt="BRUDO Studios™ logo" />
+    <span class="brand-name">BRUDO Studios™</span>
+  </a>
+
+  <nav class="nav-buttons" aria-label="Primary">
+    <a class="nav-btn active" href="index.html">Home</a>
+    <a class="nav-btn" href="silent-inheritance.html">Silent Inheritance</a>
+    <a class="nav-btn" href="devlog.html" data-devlog-gate="1">Devlog</a>
+    <a class="nav-btn" href="roadmap.html" data-roadmap-gate="1">Roadmap</a>
+    <a class="nav-btn" href="#contact">Contact</a>
+    <button class="nav-btn toggle" id="theme-toggle" type="button" aria-label="Toggle theme">☀ / 🌙</button>
+  </nav>
+
+<main class="hero">
+  <div class="hero-inner">
+    <h1 class="glitch" data-text="Independent Horror, Built Slowly">Independent Horror, Built Slowly</h1>
+    <p class="hero-sub">BRUDO Studios™ is an indie studio focused on atmospheric, story-driven horror experiences.</p>
+
+    <section class="game-card-wrap">
+      <a class="game-card" href="silent-inheritance.html" aria-label="Open Silent Inheritance page">
+        <div class="game-card-top">
+          <span class="mini-badge">EARLY DEVELOPMENT</span>
+          <span class="mini-badge outline">Q1 2026</span>
+        </div>
+        <h2 class="game-card-title">Silent Inheritance</h2>
+        <p class="game-card-desc"><strong>First-person psychological horror.</strong> A late-night arrival, a dark house, and a feeling that something is deeply wrong.</p>
+        <div class="game-card-cta">
+          <span>View game page</span>
+          <span class="arrow">→</span>
+        </div>
+      </a>
+    </section>
+
+    <section class="latest-wrap" aria-label="Latest devlog">
+      <div class="content-card latest-card">
+        <div class="latest-head">
+          <h2 class="latest-title">Latest devlog</h2>
+          <span class="latest-date" id="latest-devlog-date"></span>
+        </div>
+        <h3 class="latest-post-title" id="latest-devlog-title">Loading…</h3>
+        <p class="latest-excerpt" id="latest-devlog-excerpt"></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section id="contact" class="contact">
+  <h2>Contact & Community</h2>
+  <a class="discord-btn" href="https://discord.gg/cCqRzpXaU8" target="_blank" rel="noopener">
+    <span class="discord-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M19.5 6.3c-1.4-1-3-1.6-4.7-1.8l-.2.4c1 .2 2 .6 2.9 1.2-1-.5-2.1-.8-3.2-1-.6-.1-1.2-.1-1.8-.1s-1.2 0-1.8.1c-1.1.2-2.2.5-3.2 1 .9-.6 1.9-1 2.9-1.2l-.2-.4c-1.7.2-3.3.8-4.7 1.8C3.2 9 2.6 12 2.9 15c1.6 1.2 3.2 2 5 2.3l.6-.8c-1-.3-2-.8-2.8-1.4.2.1.4.3.6.4 2.7 1.5 6 1.5 8.7 0 .2-.1.4-.2.6-.4-.8.6-1.8 1.1-2.8 1.4l.6.8c1.8-.3 3.4-1.1 5-2.3.4-3-.2-6-2.3-8.7ZM9.6 13.8c-.7 0-1.2-.6-1.2-1.3s.5-1.3 1.2-1.3 1.2.6 1.2 1.3-.5 1.3-1.2 1.3Zm4.8 0c-.7 0-1.2-.6-1.2-1.3s.5-1.3 1.2-1.3 1.2.6 1.2 1.3-.5 1.3-1.2 1.3Z"/></svg>
+    </span>
+    <span>Join our Discord</span>
+  </a>
+</section>
+
+<footer>
+  <p>© BRUDO Studios™ 2026 — All rights reserved.</p>
+</footer>
+
+<div id="spoiler-modal" class="modal hidden" aria-hidden="true">
+  <div class="modal-content">
+    <h3>Spoiler Warning</h3>
+    <p>The devlog may contain hints or spoilers. Continue?</p>
+    <div class="modal-actions">
+      <button class="modal-btn danger" id="continue-devlog" type="button">Enter Devlog</button>
+      <button class="modal-btn" id="cancel-devlog" type="button">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="devlogs.js"></script>
+<script src="roadmap.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
